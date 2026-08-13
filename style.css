@@ -1,0 +1,1041 @@
+/* ==========================================
+   GENERAL RESET
+========================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffe6f0,
+        #f7e8ff,
+        #e8f0ff
+    );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 30px;
+
+    color: #333;
+}
+
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* ==========================================
+   ALL SCREENS
+========================================== */
+
+.screen {
+    display: none;
+
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-radius: 25px;
+
+    padding: 45px;
+
+    text-align: center;
+
+    box-shadow:
+        0 15px 40px rgba(100, 60, 100, 0.15);
+
+    animation: fadeIn 0.4s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+
+/* ==========================================
+   FADE ANIMATION
+========================================== */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==========================================
+   WELCOME SCREEN
+========================================== */
+
+#welcome-screen {
+    background:
+        linear-gradient(
+            135deg,
+            #fff5fa,
+            #f8edff
+        );
+}
+
+.emoji {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+#welcome-screen h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #c94f87;
+    margin-bottom: 25px;
+}
+
+#welcome-screen p {
+    font-size: 19px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+#welcome-screen h2 {
+    color: #9a4d82;
+    font-size: 23px;
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   QUESTION NUMBER
+   LEVEL 1 - PINK
+========================================== */
+
+.question-number {
+    display: inline-block;
+
+    background: #f5d6e7;
+
+    color: #9b3e70;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   QUESTION HEADINGS
+========================================== */
+
+.screen h1 {
+    font-size: 30px;
+
+    line-height: 1.35;
+
+    color: #444;
+
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   ANSWERS
+========================================== */
+
+.answers {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    width: 100%;
+
+    margin: 0 auto;
+}
+
+.answers button {
+    width: 100%;
+
+    text-align: left;
+
+    padding: 17px 20px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #fff1f7;
+
+    color: #444;
+
+    font-size: 17px;
+
+    line-height: 1.4;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.answers button:hover {
+    background: #ffdce9;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(200, 70, 130, 0.15);
+}
+
+.answers button span {
+    font-weight: bold;
+
+    color: #c94f87;
+
+    margin-right: 8px;
+}
+
+
+/* ==========================================
+   GENERAL BUTTONS
+========================================== */
+
+button {
+    border: none;
+
+    border-radius: 30px;
+
+    padding: 14px 28px;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    background: #c94f87;
+
+    color: white;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 18px rgba(190, 60, 120, 0.25);
+
+    background: #b83d76;
+}
+
+
+/* ==========================================
+   RESULT SCREENS
+========================================== */
+
+.success-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.bonus-title {
+    font-size: 21px;
+
+    font-weight: bold;
+
+    color: #c94f87;
+
+    margin-bottom: 12px;
+}
+
+.screen p {
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 18px;
+
+    color: #555;
+}
+
+.screen strong {
+    color: #9d3d6e;
+}
+
+
+/* ==========================================
+   COMMENT BOX
+========================================== */
+
+.comment-box {
+    margin: 25px auto;
+
+    width: 100%;
+
+    text-align: left;
+}
+
+.comment-box label {
+    display: block;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    color: #8e3c67;
+
+    margin-bottom: 10px;
+}
+
+.comment-box textarea {
+    width: 100%;
+
+    resize: vertical;
+
+    min-height: 130px;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    border: 2px solid #f0c8db;
+
+    background: #fffafd;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    color: #444;
+
+    outline: none;
+
+    transition: border 0.2s ease;
+}
+
+.comment-box textarea:focus {
+    border-color: #c94f87;
+}
+
+.small-note {
+    font-size: 14px !important;
+    color: #888 !important;
+}
+
+
+/* ==========================================
+   WRONG ANSWER POPUP
+========================================== */
+
+.popup-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(50, 20, 40, 0.45);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: 0.25s ease;
+
+    z-index: 1000;
+}
+
+.popup-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup-card {
+    width: 100%;
+
+    max-width: 450px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 35px 30px;
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.2);
+
+    animation: popupIn 0.3s ease;
+}
+
+@keyframes popupIn {
+
+    from {
+        transform: scale(0.85);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.wrong-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.popup-card h2 {
+    color: #c94f87;
+    margin-bottom: 15px;
+}
+
+.popup-card p {
+    font-size: 17px;
+
+    line-height: 1.5;
+
+    margin-bottom: 25px;
+
+    color: #555;
+}
+
+
+/* ==========================================
+   LEVEL 2
+   PURPLE THEME 💜
+========================================== */
+
+.level2-screen {
+    background:
+        linear-gradient(
+            135deg,
+            #faf5ff,
+            #f0e8ff
+        );
+}
+
+.level2-screen .level-badge {
+    display: inline-block;
+
+    background: #e5d5ff;
+
+    color: #7043a1;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    margin-bottom: 18px;
+}
+
+.level2-screen .question-number {
+    background: #e7dcf8;
+    color: #7043a1;
+}
+
+.level2-screen .answers button {
+    background: #f5efff;
+}
+
+.level2-screen .answers button:hover {
+    background: #e8d9ff;
+}
+
+.level2-screen .answers button span {
+    color: #7043a1;
+}
+
+.level2-screen button {
+    background: #8050b5;
+}
+
+.level2-screen button:hover {
+    background: #6f409f;
+}
+
+.level2-screen .bonus-title {
+    color: #7043a1;
+}
+
+.level2-screen strong {
+    color: #7043a1;
+}
+
+.level2-screen .comment-box label {
+    color: #7043a1;
+}
+
+.level2-screen .comment-box textarea {
+    border-color: #d9c5f2;
+}
+
+.level2-screen .comment-box textarea:focus {
+    border-color: #8050b5;
+}
+
+
+/* ==========================================
+   PERIOD CARE
+   MAGENTA / DEEP ROSE THEME ❤️‍🔥
+========================================== */
+
+.period-screen {
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #f9d9e7,
+            #f5c4d8
+        );
+}
+
+.period-screen .level-badge {
+    display: inline-block;
+
+    background: #d94f83;
+
+    color: white;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    margin-bottom: 18px;
+}
+
+.period-screen .question-number {
+    background: #f0b4cb;
+    color: #8d1745;
+}
+
+.period-screen h1 {
+    color: #721c3d;
+}
+
+.period-screen .answers button {
+    background: #fff5f8;
+
+    border: 1px solid #edbfd1;
+}
+
+.period-screen .answers button:hover {
+    background: #ffdce8;
+
+    border-color: #d94f83;
+
+    box-shadow:
+        0 6px 18px rgba(190, 50, 100, 0.18);
+}
+
+.period-screen .answers button span {
+    color: #c52e68;
+}
+
+.period-screen button {
+    background: #c52e68;
+}
+
+.period-screen button:hover {
+    background: #a91f55;
+}
+
+.period-screen .bonus-title {
+    color: #c52e68;
+}
+
+.period-screen strong {
+    color: #a91f55;
+}
+
+.period-screen .comment-box label {
+    color: #a91f55;
+}
+
+.period-screen .comment-box textarea {
+    border-color: #e7a9c0;
+    background: #fffafb;
+}
+
+.period-screen .comment-box textarea:focus {
+    border-color: #c52e68;
+}
+
+
+/* ==========================================
+   LEVEL 3
+   DARK TEAL / NAVY + GOLD 🖤
+========================================== */
+
+.level3-screen {
+    background:
+        linear-gradient(
+            135deg,
+            #16232b,
+            #19383a,
+            #102c32
+        );
+
+    color: #f5f5f5;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.30);
+}
+
+.level3-screen .level-badge {
+    display: inline-block;
+
+    background: #c9a84c;
+
+    color: #172027;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    margin-bottom: 18px;
+
+    letter-spacing: 0.5px;
+}
+
+.level3-screen .question-number {
+    background: #28545a;
+    color: #e3c968;
+}
+
+.level3-screen h1 {
+    color: #f5f1df;
+}
+
+.level3-screen .answers button {
+    background: #f1eee5;
+
+    color: #263238;
+
+    border: 2px solid transparent;
+}
+
+.level3-screen .answers button:hover {
+    background: #e6dfc9;
+
+    border-color: #c9a84c;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 18px rgba(201, 168, 76, 0.20);
+}
+
+.level3-screen .answers button span {
+    color: #287b7c;
+}
+
+.level3-screen button {
+    background: #c9a84c;
+    color: #172027;
+}
+
+.level3-screen button:hover {
+    background: #dfc260;
+    color: #172027;
+}
+
+.level3-screen .bonus-title {
+    color: #dfc260;
+}
+
+.level3-screen p {
+    color: #e1e7e7;
+}
+
+.level3-screen strong {
+    color: #e3c968;
+}
+
+.level3-screen .success-icon {
+    color: #dfc260;
+}
+
+.level3-screen .comment-box label {
+    color: #e3c968;
+}
+
+.level3-screen .comment-box textarea {
+    background: #f1eee5;
+
+    color: #263238;
+
+    border: 2px solid #467174;
+}
+
+.level3-screen .comment-box textarea:focus {
+    border-color: #c9a84c;
+
+    outline: none;
+
+    box-shadow:
+        0 0 0 3px rgba(201, 168, 76, 0.15);
+}
+
+.level3-screen .small-note {
+    color: #b9c6c7 !important;
+}
+
+
+/* ==========================================
+   LEVEL 5
+   SKY BLUE / OCEAN BLUE THEME 💙
+   
+   NEW 5 RELATIONSHIP QUESTIONS
+========================================== */
+
+.level5-screen {
+    background:
+        linear-gradient(
+            135deg,
+            #eef9ff,
+            #dff3ff,
+            #e8f7ff
+        );
+
+    color: #234;
+}
+
+
+/* ==========================================
+   LEVEL 5 BADGE
+========================================== */
+
+.level5-screen .level-badge {
+    display: inline-block;
+
+    background: linear-gradient(
+        135deg,
+        #4da8d8,
+        #3296c8
+    );
+
+    color: white;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    margin-bottom: 18px;
+
+    letter-spacing: 0.5px;
+
+    box-shadow:
+        0 5px 15px rgba(50, 150, 200, 0.20);
+}
+
+
+/* ==========================================
+   LEVEL 5 QUESTION NUMBER
+========================================== */
+
+.level5-screen .question-number {
+    background: #c8e9f8;
+
+    color: #19709e;
+}
+
+
+/* ==========================================
+   LEVEL 5 HEADINGS
+========================================== */
+
+.level5-screen h1 {
+    color: #24536b;
+}
+
+.level5-screen h2 {
+    color: #287fa8;
+
+    margin: 20px 0;
+
+    line-height: 1.4;
+}
+
+
+/* ==========================================
+   LEVEL 5 ANSWERS
+========================================== */
+
+.level5-screen .answers button {
+    background: #f4fbff;
+
+    color: #334;
+
+    border: 1px solid #c8e7f5;
+
+    box-shadow:
+        0 3px 10px rgba(60, 150, 200, 0.06);
+}
+
+.level5-screen .answers button:hover {
+    background: #dff4ff;
+
+    border-color: #4da8d8;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 18px rgba(60, 150, 200, 0.18);
+}
+
+.level5-screen .answers button span {
+    color: #2085b5;
+}
+
+
+/* ==========================================
+   LEVEL 5 GENERAL BUTTONS
+========================================== */
+
+.level5-screen button {
+    background: #3296c8;
+
+    color: white;
+}
+
+.level5-screen button:hover {
+    background: #237da9;
+}
+
+
+/* ==========================================
+   LEVEL 5 LESSON
+========================================== */
+
+.level5-screen .bonus-title {
+    color: #2182ad;
+}
+
+.level5-screen p {
+    color: #49616d;
+}
+
+.level5-screen strong {
+    color: #19759d;
+}
+
+.level5-screen .success-icon {
+    color: #3296c8;
+}
+
+
+/* ==========================================
+   LEVEL 5 COMMENT BOX
+========================================== */
+
+.level5-screen .comment-box label {
+    color: #24799f;
+}
+
+.level5-screen .comment-box textarea {
+    background: #f8fdff;
+
+    color: #334;
+
+    border: 2px solid #b9dfee;
+}
+
+.level5-screen .comment-box textarea:focus {
+    border-color: #3296c8;
+
+    outline: none;
+
+    box-shadow:
+        0 0 0 3px rgba(50, 150, 200, 0.15);
+}
+
+.level5-screen .small-note {
+    color: #70848d !important;
+}
+
+
+/* ==========================================
+   LEVEL 5 RESULT CARD
+========================================== */
+
+.level5-screen .success-icon {
+    font-size: 60px;
+
+    margin-bottom: 18px;
+
+    text-shadow:
+        0 3px 10px rgba(50, 150, 200, 0.15);
+}
+
+
+/* ==========================================
+   FINAL SCREEN
+========================================== */
+
+#final-screen {
+    background:
+        linear-gradient(
+            135deg,
+            #16232b,
+            #19383a,
+            #102c32
+        );
+
+    color: #f5f5f5;
+}
+
+#final-screen h1 {
+    color: #e3c968;
+}
+
+#final-screen h2 {
+    color: #c9a84c;
+
+    margin: 20px 0;
+
+    line-height: 1.4;
+}
+
+#final-screen p {
+    color: #e1e7e7;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .screen {
+        width: 100%;
+
+        padding: 30px 20px;
+
+        border-radius: 20px;
+    }
+
+    .screen h1 {
+        font-size: 24px;
+    }
+
+    #welcome-screen h1 {
+        font-size: 32px;
+    }
+
+    #welcome-screen h2 {
+        font-size: 19px;
+    }
+
+    .answers button {
+        font-size: 15px;
+
+        padding: 15px;
+    }
+
+    .screen p {
+        font-size: 16px;
+    }
+
+    .emoji {
+        font-size: 48px;
+    }
+
+    button {
+        font-size: 15px;
+
+        padding: 13px 22px;
+    }
+
+    .popup-card {
+        padding: 30px 20px;
+    }
+
+    .level5-screen h1 {
+        font-size: 23px;
+    }
+
+    .level5-screen .answers button {
+        font-size: 15px;
+
+        padding: 14px;
+    }
+}
+/* ==========================================
+   CREATED BY
+========================================== */
+
+.created-by {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 14px;
+    color: #777;
+}
+
+.created-by strong {
+    color: #c94f87;
+}

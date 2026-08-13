@@ -1,0 +1,2389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>How to Treat Your Girl 💕</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ==================================================
+         LEVEL 5 ONLY
+         NEW BLUE / SKY THEME
+    =================================================== -->
+
+    <style>
+        .level5-screen {
+            background:
+                linear-gradient(
+                    135deg,
+                    #eef9ff,
+                    #dff4ff,
+                    #e8f0ff
+                );
+
+            color: #243b53;
+        }
+
+        .level5-screen .level-badge {
+            display: inline-block;
+
+            background: #4da6d9;
+
+            color: white;
+
+            padding: 9px 20px;
+
+            border-radius: 30px;
+
+            font-weight: bold;
+
+            margin-bottom: 18px;
+
+            box-shadow: 0 5px 15px rgba(77, 166, 217, 0.20);
+        }
+
+        .level5-screen .question-number {
+            background: #ccecff;
+
+            color: #2879a8;
+        }
+
+        .level5-screen h1 {
+            color: #29465b;
+        }
+
+        .level5-screen .answers button {
+            background: #f5fbff;
+
+            color: #334e68;
+
+            border: 1px solid #c7e7f7;
+        }
+
+        .level5-screen .answers button:hover {
+            background: #dff4ff;
+
+            border-color: #4da6d9;
+
+            box-shadow:
+                0 6px 18px rgba(77, 166, 217, 0.18);
+        }
+
+        .level5-screen .answers button span {
+            color: #2f86b5;
+        }
+
+        .level5-screen button {
+            background: #3f91c2;
+
+            color: white;
+        }
+
+        .level5-screen button:hover {
+            background: #2879a8;
+        }
+
+        .level5-screen .bonus-title {
+            color: #2879a8;
+        }
+
+        .level5-screen strong {
+            color: #246b91;
+        }
+
+        .level5-screen .comment-box label {
+            color: #2879a8;
+        }
+
+        .level5-screen .comment-box textarea {
+            border-color: #b9dff2;
+
+            background: #fafdff;
+        }
+
+        .level5-screen .comment-box textarea:focus {
+            border-color: #3f91c2;
+
+            box-shadow:
+                0 0 0 3px rgba(63, 145, 194, 0.12);
+        }
+
+        .level5-screen .small-note {
+            color: #718096 !important;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+
+    <!-- ==================================================
+         WELCOME SCREEN
+    =================================================== -->
+
+    <section id="welcome-screen" class="screen active">
+
+        <div class="emoji">💕</div>
+
+        <h1>
+            Welcome to<br>
+            “How to Treat Your Girl”
+        </h1>
+
+        <p>
+            Today's treatment plan:
+        </p>
+
+        <h2>
+            Love, Care & Common Sense 🩺😂
+        </h2>
+
+        <button onclick="startQuiz()">
+            Start the Challenge 💕
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 1 - QUESTION 1
+    =================================================== -->
+
+    <section id="question-1" class="screen">
+
+        <div class="question-number">
+            Question 1
+        </div>
+
+        <h1>
+            Where would you take your girl on a first date?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkAnswer(1, 'A')">
+                <span>A.</span>
+                A place where you can actually talk and spend time together
+            </button>
+
+            <button onclick="checkAnswer(1, 'B')">
+                <span>B.</span>
+                A loud nightclub where you can't hear each other
+            </button>
+
+            <button onclick="checkAnswer(1, 'C')">
+                <span>C.</span>
+                A place you personally like without asking what she enjoys
+            </button>
+
+            <button onclick="checkAnswer(1, 'D')">
+                <span>D.</span>
+                A 5-hour road trip with no plan
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 1 Q1 RESULT -->
+
+    <section id="question-1-result" class="screen">
+
+        <div class="success-icon">✅</div>
+
+        <h1>Correct! 💕</h1>
+
+        <p class="bonus-title">
+            Bonus Scenario:
+        </p>
+
+        <p>
+            If it's <strong>morning</strong>, a café or a nice walk is a good option
+            — <em>no climbing mountains for now 😂</em>.
+        </p>
+
+        <p>
+            If it's <strong>evening</strong>, you could choose a nice dinner
+            or another comfortable place where you can talk.
+        </p>
+
+        <button onclick="showQuestion(2)">
+            Next Question →
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 1 - QUESTION 2
+    =================================================== -->
+
+    <section id="question-2" class="screen">
+
+        <div class="question-number">
+            Question 2
+        </div>
+
+        <h1>
+            Your girl is telling you about something that happened
+            during her day. What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkAnswer(2, 'A')">
+                <span>A.</span>
+                Interrupt her and tell her what she should have done
+            </button>
+
+            <button onclick="checkAnswer(2, 'B')">
+                <span>B.</span>
+                Start talking about something that happened to you
+            </button>
+
+            <button onclick="checkAnswer(2, 'C')">
+                <span>C.</span>
+                Listen, let her finish, and then respond
+            </button>
+
+            <button onclick="checkAnswer(2, 'D')">
+                <span>D.</span>
+                Immediately search for a solution
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 1 Q2 RESULT -->
+
+    <section id="question-2-result" class="screen">
+
+        <div class="success-icon">💡</div>
+
+        <h1>Correct! 💕</h1>
+
+        <p class="bonus-title">
+            Lesson:
+        </p>
+
+        <p>
+            Sometimes she doesn't need a solution.
+            She just wants you to <strong>listen</strong>. 🥹💕
+        </p>
+
+        <button onclick="showQuestion(3)">
+            Next Question →
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 1 - QUESTION 3
+    =================================================== -->
+
+    <section id="question-3" class="screen">
+
+        <div class="question-number">
+            Question 3
+        </div>
+
+        <h1>
+            When you are out with your girl,
+            what is a good basic etiquette?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkAnswer(3, 'A')">
+                <span>A.</span>
+                Walk ahead of her and let her handle the doors herself
+            </button>
+
+            <button onclick="checkAnswer(3, 'B')">
+                <span>B.</span>
+                Open the door for her when getting out of the car
+                or entering a restaurant/store
+            </button>
+
+            <button onclick="checkAnswer(3, 'C')">
+                <span>C.</span>
+                Always make her walk behind you
+            </button>
+
+            <button onclick="checkAnswer(3, 'D')">
+                <span>D.</span>
+                Wait for her to open the door for you
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 1 Q3 RESULT -->
+
+    <section id="question-3-result" class="screen">
+
+        <div class="success-icon">💡</div>
+
+        <h1>Correct! 💕</h1>
+
+        <p class="bonus-title">
+            Lesson:
+        </p>
+
+        <p>
+            Small gestures like opening the car door or holding/opening
+            a door can show <strong>thoughtfulness and respect</strong>.
+        </p>
+
+        <p>
+            It's not about treating her as incapable —
+            it's simply a <strong>considerate gesture</strong>. 💕
+        </p>
+
+        <button onclick="showQuestion(4)">
+            Next Question →
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 1 - QUESTION 4
+    =================================================== -->
+
+    <section id="question-4" class="screen">
+
+        <div class="question-number">
+            Question 4
+        </div>
+
+        <h1>
+            You're planning to take her somewhere.
+            What is a good thing to do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkAnswer(4, 'A')">
+                <span>A.</span>
+                Decide everything yourself because you know what's best
+            </button>
+
+            <button onclick="checkAnswer(4, 'B')">
+                <span>B.</span>
+                Ask what she likes and consider her interests
+            </button>
+
+            <button onclick="checkAnswer(4, 'C')">
+                <span>C.</span>
+                Take her to the most expensive place possible
+            </button>
+
+            <button onclick="checkAnswer(4, 'D')">
+                <span>D.</span>
+                Tell her where you're going only after you arrive
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 1 Q4 RESULT -->
+
+    <section id="question-4-result" class="screen">
+
+        <div class="success-icon">💡</div>
+
+        <h1>Correct! 💕</h1>
+
+        <p class="bonus-title">
+            Lesson:
+        </p>
+
+        <p>
+            A date isn't about impressing her with money.
+            It's about <strong>making the experience enjoyable for both of you</strong>.
+        </p>
+
+        <button onclick="showQuestion(5)">
+            Next Question →
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 1 - QUESTION 5
+    =================================================== -->
+
+    <section id="question-5" class="screen">
+
+        <div class="question-number">
+            Question 5
+        </div>
+
+        <h1>
+            During a conversation, she disagrees with you.
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkAnswer(5, 'A')">
+                <span>A.</span>
+                Try to prove that you're right
+            </button>
+
+            <button onclick="checkAnswer(5, 'B')">
+                <span>B.</span>
+                Tell her she's overreacting
+            </button>
+
+            <button onclick="checkAnswer(5, 'C')">
+                <span>C.</span>
+                Listen to her perspective and discuss it respectfully
+            </button>
+
+            <button onclick="checkAnswer(5, 'D')">
+                <span>D.</span>
+                Stop talking to her
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 1 Q5 RESULT -->
+
+    <section id="question-5-result" class="screen">
+
+        <div class="success-icon">💡</div>
+
+        <h1>Correct! 💕</h1>
+
+        <p class="bonus-title">
+            Lesson:
+        </p>
+
+        <p>
+            <strong>Disagreement doesn't mean disrespect.</strong>
+            You don't have to win every conversation. 💕
+        </p>
+
+        <button onclick="showQuestion('level-1-comment')">
+            Continue → 💌
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 1 COMMENT
+    =================================================== -->
+
+    <section id="level-1-comment" class="screen">
+
+        <div class="emoji">💌</div>
+
+        <h1>
+            Before We Continue... 💕
+        </h1>
+
+        <p>
+            Okay Baby, you've completed the first level! 😂🩺
+        </p>
+
+        <p>
+            Now it's your turn to say something from your heart. ❤️
+        </p>
+
+        <div class="comment-box">
+
+            <label for="relationship-comment">
+                One thing I want to do better for my girl is...
+            </label>
+
+            <textarea
+                id="relationship-comment"
+                placeholder="Write something from your heart... 💕"
+                rows="5"
+            ></textarea>
+
+        </div>
+
+        <p class="small-note">
+            Don't worry, this isn't graded. 😂💕
+        </p>
+
+        <button onclick="saveComment()">
+            Save My Answer 💕
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 2 - QUESTION 1
+    =================================================== -->
+
+    <section id="question-6" class="screen level2-screen">
+
+        <div class="level-badge">
+            ✨ LEVEL 2 ✨
+        </div>
+
+        <div class="question-number">
+            Question 1
+        </div>
+
+        <h1>
+            Your girl gets angry with you during an argument.
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel2Answer(1, 'A')">
+                <span>A.</span>
+                Get angry and raise your voice too
+            </button>
+
+            <button onclick="checkLevel2Answer(1, 'B')">
+                <span>B.</span>
+                Tell her she's being dramatic
+            </button>
+
+            <button onclick="checkLevel2Answer(1, 'C')">
+                <span>C.</span>
+                Stay calm, let her express what is bothering her,
+                and talk once things settle down
+            </button>
+
+            <button onclick="checkLevel2Answer(1, 'D')">
+                <span>D.</span>
+                Ignore her completely until she apologizes
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 2 Q1 RESULT -->
+
+    <section id="level2-question-1-result" class="screen level2-screen">
+
+        <div class="success-icon">✨</div>
+
+        <h1>
+            That's the one! 💕
+        </h1>
+
+        <p class="bonus-title">
+            Level 2 Lesson 💡
+        </p>
+
+        <p>
+            Don't turn her anger into a competition.
+            <strong>
+                Stay calm, listen, and give her space to express herself.
+            </strong>
+        </p>
+
+        <button onclick="showQuestion('question-7')">
+            Next Question → 💜
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 2 - QUESTION 2
+    =================================================== -->
+
+    <section id="question-7" class="screen level2-screen">
+
+        <div class="level-badge">
+            ✨ LEVEL 2 ✨
+        </div>
+
+        <div class="question-number">
+            Question 2
+        </div>
+
+        <h1>
+            Your girl is the eldest among her sisters and is usually
+            very responsible and mature. What should you remember?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel2Answer(2, 'A')">
+                <span>A.</span>
+                She's mature, so she doesn't need emotional support
+            </button>
+
+            <button onclick="checkLevel2Answer(2, 'B')">
+                <span>B.</span>
+                She's used to handling things, so you should let her handle everything
+            </button>
+
+            <button onclick="checkLevel2Answer(2, 'C')">
+                <span>C.</span>
+                She should always be the strong one
+            </button>
+
+            <button onclick="checkLevel2Answer(2, 'D')">
+                <span>D.</span>
+                Even a strong and responsible person sometimes wants
+                to be pampered, supported, and taken care of
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 2 Q2 RESULT -->
+
+    <section id="level2-question-2-result" class="screen level2-screen">
+
+        <div class="success-icon">💜</div>
+
+        <h1>
+            You got it! ✨
+        </h1>
+
+        <p class="bonus-title">
+            Level 2 Lesson 💡
+        </p>
+
+        <p>
+            Being independent doesn't mean she never wants support.
+            Sometimes she needs to hear:
+        </p>
+
+        <p>
+            <strong>
+                “You do whatever you want. I've got your back.”
+            </strong> ❤️
+        </p>
+
+        <button onclick="showQuestion('question-8')">
+            Next Question → 💜
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 2 - QUESTION 3
+    =================================================== -->
+
+    <section id="question-8" class="screen level2-screen">
+
+        <div class="level-badge">
+            ✨ LEVEL 2 ✨
+        </div>
+
+        <div class="question-number">
+            Question 3
+        </div>
+
+        <h1>
+            Your girl tells you she has an important decision to make.
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel2Answer(3, 'A')">
+                <span>A.</span>
+                Listen to her, understand what she wants, support her decision,
+                and if she needs your opinion, she'll ask
+            </button>
+
+            <button onclick="checkLevel2Answer(3, 'B')">
+                <span>B.</span>
+                Make the decision for her
+            </button>
+
+            <button onclick="checkLevel2Answer(3, 'C')">
+                <span>C.</span>
+                Tell her what you would do and expect her to follow it
+            </button>
+
+            <button onclick="checkLevel2Answer(3, 'D')">
+                <span>D.</span>
+                Tell her not to worry about it
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 2 Q3 RESULT -->
+
+    <section id="level2-question-3-result" class="screen level2-screen">
+
+        <div class="success-icon">💜</div>
+
+        <h1>
+            Exactly! ✨
+        </h1>
+
+        <p class="bonus-title">
+            Level 2 Lesson 💡
+        </p>
+
+        <p>
+            Supporting her doesn't always mean
+            <strong>making the decision for her.</strong>
+        </p>
+
+        <p>
+            Sometimes it means being the person standing beside her
+            while she makes it. ❤️
+        </p>
+
+        <button onclick="showQuestion('question-9')">
+            Next Question → 💜
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 2 - QUESTION 4
+    =================================================== -->
+
+    <section id="question-9" class="screen level2-screen">
+
+        <div class="level-badge">
+            ✨ LEVEL 2 ✨
+        </div>
+
+        <div class="question-number">
+            Question 4
+        </div>
+
+        <h1>
+            Your girl has accomplished something important,
+            but she says, “It's not a big deal.”
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel2Answer(4, 'A')">
+                <span>A.</span>
+                Agree and change the subject
+            </button>
+
+            <button onclick="checkLevel2Answer(4, 'B')">
+                <span>B.</span>
+                Celebrate her achievement and let her know you're proud of her
+            </button>
+
+            <button onclick="checkLevel2Answer(4, 'C')">
+                <span>C.</span>
+                Tell her she's being dramatic
+            </button>
+
+            <button onclick="checkLevel2Answer(4, 'D')">
+                <span>D.</span>
+                Say, “You could have done even better.”
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 2 Q4 RESULT -->
+
+    <section id="level2-question-4-result" class="screen level2-screen">
+
+        <div class="success-icon">🎉</div>
+
+        <h1>
+            That's right! 💜
+        </h1>
+
+        <p class="bonus-title">
+            Level 2 Lesson 💡
+        </p>
+
+        <p>
+            Don't wait for her to ask for appreciation.
+            <strong>
+                Notice her efforts, celebrate her wins,
+                and let her know you're proud of her.
+            </strong> ❤️
+        </p>
+
+        <button onclick="showQuestion('question-10')">
+            Next Question → 💜
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 2 - QUESTION 5
+    =================================================== -->
+
+    <section id="question-10" class="screen level2-screen">
+
+        <div class="level-badge">
+            ✨ LEVEL 2 ✨
+        </div>
+
+        <div class="question-number">
+            Question 5
+        </div>
+
+        <h1>
+            Your girl is usually the one taking care of everyone else.
+            One day, she seems tired and overwhelmed.
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel2Answer(5, 'A')">
+                <span>A.</span>
+                Wait until she asks for help
+            </button>
+
+            <button onclick="checkLevel2Answer(5, 'B')">
+                <span>B.</span>
+                Say, “You're strong, you'll handle it.”
+            </button>
+
+            <button onclick="checkLevel2Answer(5, 'C')">
+                <span>C.</span>
+                Tell her to stop worrying because
+                <strong>my personal physician has already diagnosed the problem</strong> 💀
+            </button>
+
+            <button onclick="checkLevel2Answer(5, 'D')">
+                <span>D.</span>
+                Notice that she may need support and ask,
+                “What can I do to make things easier for you?”
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 2 Q5 RESULT -->
+
+    <section id="level2-question-5-result" class="screen level2-screen">
+
+        <div class="success-icon">💜</div>
+
+        <h1>
+            Level 2 Complete! 🎉
+        </h1>
+
+        <p class="bonus-title">
+            Final Level 2 Lesson 💡
+        </p>
+
+        <p>
+            Sometimes the person who takes care of everyone else
+            <strong>
+                also needs someone to take care of them.
+            </strong>
+        </p>
+
+        <p>
+            Sometimes the best question is simply:
+        </p>
+
+        <p>
+            <strong>
+                “What can I do to make things easier for you?” ❤️
+            </strong>
+        </p>
+
+        <button onclick="showQuestion('level-2-comment')">
+            Continue → ✨
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 2 COMMENT
+    =================================================== -->
+
+    <section id="level-2-comment" class="screen level2-screen">
+
+        <div class="emoji">💜</div>
+
+        <h1>
+            One More Thing... 🥹
+        </h1>
+
+        <p>
+            Level 2 is done, Baby! 🎉
+        </p>
+
+        <p>
+            Before we move on, tell me something from your heart. ❤️
+        </p>
+
+        <div class="comment-box">
+
+            <label for="level2-comment-text">
+                One thing I want my girl to always know is...
+            </label>
+
+            <textarea
+                id="level2-comment-text"
+                placeholder="Write something from your heart... 💜"
+                rows="5"
+            ></textarea>
+
+        </div>
+
+        <p class="small-note">
+            No wrong answers here. Just be honest. 🥹💜
+        </p>
+
+        <button onclick="saveLevel2Comment()">
+            Save My Answer 💜
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         PERIOD CARE INTRO
+    =================================================== -->
+
+    <section id="period-intro" class="screen period-screen">
+
+        <div class="level-badge">
+            🌹 SPECIAL CARE 🌹
+        </div>
+
+        <div class="emoji">
+            🌹
+        </div>
+
+        <h1>
+            A Little Special Care ❤️
+        </h1>
+
+        <p>
+            Okay Babe... this section is a little different. 🥹
+        </p>
+
+        <p>
+            It's time to learn about
+            <strong>comfort, patience & thoughtful care</strong>
+            when your girl isn't feeling her best.
+        </p>
+
+        <p>
+            Ready? 👀❤️
+        </p>
+
+        <button onclick="showQuestion('period-question-1')">
+            Enter Special Care 🌹
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         PERIOD CARE - QUESTION 1
+    =================================================== -->
+
+    <section id="period-question-1" class="screen period-screen">
+
+        <div class="level-badge">
+            🌹 SPECIAL CARE 🌹
+        </div>
+
+        <div class="question-number">
+            Question 1
+        </div>
+
+        <h1>
+            During her period, your girl may be feeling uncomfortable,
+            emotional, or having mood swings.
+            As her future husband, what should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkPeriodAnswer(1, 'A')">
+                <span>A.</span>
+                Get frustrated and tell her to calm down
+            </button>
+
+            <button onclick="checkPeriodAnswer(1, 'B')">
+                <span>B.</span>
+                Ignore her until her mood gets better
+            </button>
+
+            <button onclick="checkPeriodAnswer(1, 'C')">
+                <span>C.</span>
+                Be patient, listen to her, let her vent,
+                and give her the support and comfort she needs
+            </button>
+
+            <button onclick="checkPeriodAnswer(1, 'D')">
+                <span>D.</span>
+                Tell her that she's only feeling this way because of her period
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PERIOD Q1 RESULT -->
+
+    <section id="period-question-1-result" class="screen period-screen">
+
+        <div class="success-icon">🌹</div>
+
+        <h1>
+            That's right, Babe! 🌹
+        </h1>
+
+        <p class="bonus-title">
+            Special Care Lesson 💡
+        </p>
+
+        <p>
+            Be patient and understanding.
+            Sometimes she may simply need to let her feelings out.
+        </p>
+
+        <p>
+            <strong>
+                Listen without judging, don't take everything personally,
+                and remind her that you're there for her.
+            </strong> ❤️
+        </p>
+
+        <button onclick="showQuestion('period-question-2')">
+            Next Question → ❤️
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         PERIOD CARE - QUESTION 2
+    =================================================== -->
+
+    <section id="period-question-2" class="screen period-screen">
+
+        <div class="level-badge">
+            🌹 SPECIAL CARE 🌹
+        </div>
+
+        <div class="question-number">
+            Question 2
+        </div>
+
+        <h1>
+            Your girl is on her period and you are planning
+            to spend the evening together.
+            What would be a thoughtful thing to do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkPeriodAnswer(2, 'A')">
+                <span>A.</span>
+                Plan a very busy day without considering how she is feeling
+            </button>
+
+            <button onclick="checkPeriodAnswer(2, 'B')">
+                <span>B.</span>
+                Ask how she is feeling and plan something comfortable
+                that she would enjoy
+            </button>
+
+            <button onclick="checkPeriodAnswer(2, 'C')">
+                <span>C.</span>
+                Tell her to decide everything because it's her period
+            </button>
+
+            <button onclick="checkPeriodAnswer(2, 'D')">
+                <span>D.</span>
+                Cancel all plans without asking her what she wants
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PERIOD Q2 RESULT -->
+
+    <section id="period-question-2-result" class="screen period-screen">
+
+        <div class="success-icon">🌹</div>
+
+        <h1>
+            Good job, Darling! ❤️
+        </h1>
+
+        <p class="bonus-title">
+            Special Care Lesson 💡
+        </p>
+
+        <p>
+            Pay attention to how she is feeling and make small
+            adjustments to help her feel comfortable.
+        </p>
+
+        <p>
+            Being thoughtful doesn't mean assuming what she wants —
+            <strong>it means asking and caring.</strong> ❤️
+        </p>
+
+        <button onclick="showQuestion('period-question-3')">
+            Next Question → ❤️
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         PERIOD CARE - QUESTION 3
+    =================================================== -->
+
+    <section id="period-question-3" class="screen period-screen">
+
+        <div class="level-badge">
+            🌹 SPECIAL CARE 🌹
+        </div>
+
+        <div class="question-number">
+            Food Craving Question 🍕
+        </div>
+
+        <h1>
+            Your girl is on her period and suddenly tells you
+            she's craving her favorite food.
+            You are a doctor and usually very health-conscious.
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkPeriodAnswer(3, 'A')">
+                <span>A.</span>
+                Give her a lecture about healthy eating because
+                <strong>Dr. Saheb has entered the chat</strong> 🩺😭
+            </button>
+
+            <button onclick="checkPeriodAnswer(3, 'B')">
+                <span>B.</span>
+                Tell her to control the craving because
+                you're a doctor and know what's best
+            </button>
+
+            <button onclick="checkPeriodAnswer(3, 'C')">
+                <span>C.</span>
+                Let her enjoy what she's craving, and if possible,
+                get it for her or make it for her.
+               
+            </button>
+
+            <button onclick="checkPeriodAnswer(3, 'D')">
+                <span>D.</span>
+                Tell her she can have it only if she eats
+                something healthy first
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PERIOD Q3 RESULT -->
+
+    <section id="period-question-3-result" class="screen period-screen">
+
+        <div class="success-icon">🍕❤️</div>
+
+        <h1>
+            Doctor Mode: OFF. ❤️
+        </h1>
+
+        <p class="bonus-title">
+            Special Care Lesson 💡
+        </p>
+
+        <p>
+            Sometimes being a supportive partner means putting
+            the health lecture aside.
+        </p>
+
+        <p>
+            If there's no specific reason for her to avoid the food,
+            let her enjoy it and make her feel cared for. ❤️
+        </p>
+
+        <p>
+            <strong>
+                Doctor mode OFF. Future-husband mode ON. 😂
+            </strong>
+        </p>
+
+        <button onclick="showQuestion('period-comment')">
+            Finish Special Care ❤️
+        </button>
+
+    </section>
+
+
+    <!-- PERIOD COMMENT -->
+
+    <section id="period-comment" class="screen period-screen">
+
+        <div class="emoji">
+            🌹❤️
+        </div>
+
+        <h1>
+            One Sweet Thought... 🥹
+        </h1>
+
+        <p>
+            Okay Darling... tell me something you would do
+            to make your girl feel comfortable when she's
+            not feeling her best.
+        </p>
+
+        <div class="comment-box">
+
+            <label for="period-comment-text">
+                One thing I would do to make my girl feel cared for is...
+            </label>
+
+            <textarea
+                id="period-comment-text"
+                placeholder="Write something sweet... ❤️"
+                rows="5"
+            ></textarea>
+
+        </div>
+
+        <p class="small-note">
+            This one is from the heart. 🌹
+        </p>
+
+        <button onclick="savePeriodComment()">
+            Save My Answer ❤️
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 4 INTRO
+    =================================================== -->
+
+    <section id="level-4-intro" class="screen level4-screen">
+
+        <div class="level-badge">
+            🖤 LEVEL 4 🖤
+        </div>
+
+        <div class="emoji">
+            🖤
+        </div>
+
+        <h1>
+            Now We're Getting Serious... 🖤
+        </h1>
+
+        <p>
+            You've learned about dates, communication,
+            support, and special care.
+        </p>
+
+        <p>
+            Now let's test the deeper part:
+            <strong>understanding, communication, patience,
+            and partnership.</strong>
+        </p>
+
+        <p>
+            Ready, future husband? 👀
+        </p>
+
+        <button onclick="showQuestion('level4-question-1')">
+            Enter Level 4 🖤
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 4 - QUESTION 1
+    =================================================== -->
+
+    <section id="level4-question-1" class="screen level4-screen">
+
+        <div class="level-badge">
+            🖤 LEVEL 4 🖤
+        </div>
+
+        <div class="question-number">
+            Question 1
+        </div>
+
+        <h1>
+            Your girl tells you that something you said hurt her feelings.
+            You didn't mean to hurt her. What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel4Answer(1, 'A')">
+                <span>A.</span>
+                “I didn't mean it, so you shouldn't be upset.”
+            </button>
+
+            <button onclick="checkLevel4Answer(1, 'B')">
+                <span>B.</span>
+                Explain why she's wrong to feel hurt
+            </button>
+
+            <button onclick="checkLevel4Answer(1, 'C')">
+                <span>C.</span>
+                Listen to her, understand why it hurt her,
+                apologize, and be more careful next time
+            </button>
+
+            <button onclick="checkLevel4Answer(1, 'D')">
+                <span>D.</span>
+                Stop talking about it because you don't want an argument
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 4 Q1 RESULT -->
+
+    <section id="level4-question-1-result" class="screen level4-screen">
+
+        <div class="success-icon">🖤</div>
+
+        <h1>
+            That's the right mindset. 🖤
+        </h1>
+
+        <p class="bonus-title">
+            Lesson 💡
+        </p>
+
+        <p>
+            Your intention and her feelings can both be real.
+            You don't have to agree that you did something wrong
+            to understand why she was hurt.
+        </p>
+
+        <button onclick="showQuestion('level4-question-2')">
+            Next Question →
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 4 - QUESTION 2
+    =================================================== -->
+
+    <section id="level4-question-2" class="screen level4-screen">
+
+        <div class="level-badge">
+            🖤 LEVEL 4 🖤
+        </div>
+
+        <div class="question-number">
+            Question 2
+        </div>
+
+        <h1>
+            Your girl has been busy with work/family and hasn't been
+            giving you as much attention as usual. What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel4Answer(2, 'A')">
+                <span>A.</span>
+                Become distant so she realizes what she's doing
+            </button>
+
+            <button onclick="checkLevel4Answer(2, 'B')">
+                <span>B.</span>
+                Complain that she doesn't care about you anymore
+            </button>
+
+            <button onclick="checkLevel4Answer(2, 'C')">
+                <span>C.</span>
+                Talk to her honestly, ask how she's doing,
+                and understand what she has going on
+            </button>
+
+            <button onclick="checkLevel4Answer(2, 'D')">
+                <span>D.</span>
+                Assume she has lost interest in you
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 4 Q2 RESULT -->
+
+    <section id="level4-question-2-result" class="screen level4-screen">
+
+        <div class="success-icon">💬</div>
+
+        <h1>
+            Communication wins. 🖤
+        </h1>
+
+        <p class="bonus-title">
+            Lesson 💡
+        </p>
+
+        <p>
+            Don't create problems based on assumptions.
+            <strong>Communicate first</strong> and understand what
+            your partner is going through.
+        </p>
+
+        <button onclick="showQuestion('level4-question-3')">
+            Next Question →
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 4 - QUESTION 3
+    =================================================== -->
+
+    <section id="level4-question-3" class="screen level4-screen">
+
+        <div class="level-badge">
+            🖤 LEVEL 4 🖤
+        </div>
+
+        <div class="question-number">
+            Question 3
+        </div>
+
+        <h1>
+            Your girl is talking excitedly about something she loves,
+            but you don't really find the topic interesting.
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel4Answer(3, 'A')">
+                <span>A.</span>
+                Tell her you're not interested and change the topic
+            </button>
+
+            <button onclick="checkLevel4Answer(3, 'B')">
+                <span>B.</span>
+                Keep looking at your phone while she talks
+            </button>
+
+            <button onclick="checkLevel4Answer(3, 'C')">
+                <span>C.</span>
+                Listen to her and show interest because it makes
+                her happy to share it with you
+            </button>
+
+            <button onclick="checkLevel4Answer(3, 'D')">
+                <span>D.</span>
+                Tell her she's talking too much
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 4 Q3 RESULT -->
+
+    <section id="level4-question-3-result" class="screen level4-screen">
+
+        <div class="success-icon">✨</div>
+
+        <h1>
+            It's about her, not just the topic. 🖤
+        </h1>
+
+        <p class="bonus-title">
+            Lesson 💡
+        </p>
+
+        <p>
+            You don't have to love everything she loves.
+            But when something is important or exciting to her,
+            showing interest means showing interest in
+            <strong>her</strong>.
+        </p>
+
+        <button onclick="showQuestion('level4-question-4')">
+            Next Question →
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 4 - QUESTION 4
+    =================================================== -->
+
+    <section id="level4-question-4" class="screen level4-screen">
+
+        <div class="level-badge">
+            🖤 LEVEL 4 🖤
+        </div>
+
+        <div class="question-number">
+            Question 4
+        </div>
+
+        <h1>
+            You and your girl have both been very busy and haven't
+            had much time together lately. What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel4Answer(4, 'A')">
+                <span>A.</span>
+                Blame her for not making enough time
+            </button>
+
+            <button onclick="checkLevel4Answer(4, 'B')">
+                <span>B.</span>
+                Stop messaging her to see if she notices
+            </button>
+
+            <button onclick="checkLevel4Answer(4, 'C')">
+                <span>C.</span>
+                Talk about it and make an effort to find time
+                that works for both of you
+            </button>
+
+            <button onclick="checkLevel4Answer(4, 'D')">
+                <span>D.</span>
+                Assume she doesn't want to spend time with you anymore
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 4 Q4 RESULT -->
+
+    <section id="level4-question-4-result" class="screen level4-screen">
+
+        <div class="success-icon">
+            ⏳🖤
+        </div>
+
+        <h1>
+            Busy doesn't mean forgotten. 🖤
+        </h1>
+
+        <p class="bonus-title">
+            Lesson 💡
+        </p>
+
+        <p>
+            Life gets busy. Instead of blaming each other,
+            <strong>communicate and make time for the relationship.</strong>
+        </p>
+
+        <button onclick="showQuestion('level4-question-5')">
+            Final Question →
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 4 - QUESTION 5
+    =================================================== -->
+
+    <section id="level4-question-5" class="screen level4-screen">
+
+        <div class="level-badge">
+            🖤 FINAL QUESTION 🖤
+        </div>
+
+        <div class="question-number">
+            Question 5
+        </div>
+
+        <h1>
+            You and your girl strongly disagree about something important.
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel4Answer(5, 'A')">
+                <span>A.</span>
+                Keep arguing until she agrees with you
+            </button>
+
+            <button onclick="checkLevel4Answer(5, 'B')">
+                <span>B.</span>
+                Say, “I'm the man, so my decision is final.”
+            </button>
+
+            <button onclick="checkLevel4Answer(5, 'C')">
+                <span>C.</span>
+                Listen to each other's perspective, discuss the options,
+                and try to find a solution you can both accept
+            </button>
+
+            <button onclick="checkLevel4Answer(5, 'D')">
+                <span>D.</span>
+                Avoid the topic completely
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 4 Q5 RESULT -->
+
+    <section id="level4-question-5-result" class="screen level4-screen">
+
+        <div class="success-icon">
+            🖤✨
+        </div>
+
+        <h1>
+            You made it through the final level. 🥹
+        </h1>
+
+        <p class="bonus-title">
+            Final Lesson 💡
+        </p>
+
+        <p>
+            A healthy relationship isn't about one person always winning.
+            Sometimes it's about <strong>listening, compromising,
+            and finding a solution together.</strong>
+        </p>
+
+        <p>
+            Now comes the important part... ❤️
+        </p>
+
+        <button onclick="showQuestion('level4-comment')">
+            Continue → 🖤
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 4 FINAL COMMENT
+    =================================================== -->
+
+    <section id="level4-comment" class="screen level4-screen">
+
+        <div class="emoji">
+            🖤🥹
+        </div>
+
+        <h1>
+            One Last Question... ❤️
+        </h1>
+
+        <p>
+            You've made it through everything.
+            Now tell me something honestly.
+        </p>
+
+        <div class="comment-box">
+
+            <label for="level4-comment-text">
+                What kind of husband do you want to be for your girl?
+            </label>
+
+            <textarea
+                id="level4-comment-text"
+                placeholder="Write something from your heart... 🖤"
+                rows="6"
+            ></textarea>
+
+        </div>
+
+        <p class="small-note">
+            No perfect answer. Just your honest answer. 🥹
+        </p>
+
+        <!-- IMPORTANT:
+             We now go to LEVEL 5 instead of directly to final screen.
+        -->
+
+        <button onclick="saveLevel4Comment(); showQuestion('level5-intro')">
+            Continue to Level 5 💙
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         ==================================================
+         LEVEL 5 INTRO
+         NEW LEVEL
+         ==================================================
+         =================================================== -->
+
+    <section id="level5-intro" class="screen level5-screen">
+
+        <div class="level-badge">
+            💙 LEVEL 5 💙
+        </div>
+
+        <div class="emoji">
+            💙
+        </div>
+
+        <h1>
+            The Real Relationship Test... 💙
+        </h1>
+
+        <p>
+            Okay Future Husband... you've made it this far. 😂
+        </p>
+
+        <p>
+            Now we're testing something even more important:
+            <strong>understanding, emotional intelligence,
+            communication, and everyday effort.</strong>
+        </p>
+
+        <p>
+            These questions aren't about being perfect.
+            They're about knowing how to love someone
+            even when things aren't always easy. 🥹❤️
+        </p>
+
+        <p>
+            Ready for the final challenge? 👀
+        </p>
+
+        <button onclick="showQuestion('level5-question-1')">
+            Enter Level 5 💙
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 5 - QUESTION 1
+    =================================================== -->
+
+    <section id="level5-question-1" class="screen level5-screen">
+
+        <div class="level-badge">
+            💙 LEVEL 5 💙
+        </div>
+
+        <div class="question-number">
+            Question 1
+        </div>
+
+        <h1>
+            Your girl is upset with you.
+            You believe you are completely right,
+            but she is clearly hurt by something you said.
+            <br><br>
+            What is the best response?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel5Answer(1, 'A')">
+                <span>A.</span>
+                Explain your side until she understands that you're right.
+                <strong>Diagnosis: She is wrong. Treatment: 45-minute lecture.</strong>
+            </button>
+
+            <button onclick="checkLevel5Answer(1, 'B')">
+                <span>B.</span>
+                Listen to why she was hurt, explain your perspective calmly,
+                and work toward understanding each other
+            </button>
+
+            <button onclick="checkLevel5Answer(1, 'C')">
+                <span>C.</span>
+                Apologize immediately, even though you don't believe
+                you did anything wrong
+            </button>
+
+            <button onclick="checkLevel5Answer(1, 'D')">
+                <span>D.</span>
+                Give her space and wait for her to realize she misunderstood you
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 5 Q1 RESULT -->
+
+    <section id="level5-question-1-result" class="screen level5-screen">
+
+        <div class="success-icon">💙</div>
+
+        <h1>
+            That's the mindset! 💙
+        </h1>
+
+        <p class="bonus-title">
+            Level 5 Lesson 💡
+        </p>
+
+        <p>
+            You can stand by your perspective while still caring
+            about her feelings.
+        </p>
+
+        <p>
+            <strong>
+                Understanding doesn't require you to “win.”
+            </strong>
+        </p>
+
+        <button onclick="showQuestion('level5-question-2')">
+            Next Question → 💙
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 5 - QUESTION 2
+    =================================================== -->
+
+    <section id="level5-question-2" class="screen level5-screen">
+
+        <div class="level-badge">
+            💙 LEVEL 5 💙
+        </div>
+
+        <div class="question-number">
+            Question 2
+        </div>
+
+        <h1>
+            You're having an argument.
+            She says, “Fine, do whatever you want.”
+            <br><br>
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel5Answer(2, 'A')">
+                <span>A.</span>
+                “Okay, I will.”
+            </button>
+
+            <button onclick="checkLevel5Answer(2, 'B')">
+                <span>B.</span>
+                Assume she genuinely doesn't care
+            </button>
+
+            <button onclick="checkLevel5Answer(2, 'C')">
+                <span>C.</span>
+                Keep arguing until she explains herself
+            </button>
+
+            <button onclick="checkLevel5Answer(2, 'D')">
+                <span>D.</span>
+                Recognize that she may be upset and ask what
+                she actually wants to communicate
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 5 Q2 RESULT -->
+
+    <section id="level5-question-2-result" class="screen level5-screen">
+
+        <div class="success-icon">💬💙</div>
+
+        <h1>
+            Good answer. 💙
+        </h1>
+
+        <p class="bonus-title">
+            Level 5 Lesson 💡
+        </p>
+
+        <p>
+            Don't play games with words.
+            When emotions are high, slow down and communicate
+            instead of taking one sentence literally.
+        </p>
+
+        <p>
+            <strong>
+                Ask. Listen. Understand. ❤️
+            </strong>
+        </p>
+
+        <button onclick="showQuestion('level5-question-3')">
+            Next Question → 💙
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 5 - QUESTION 3
+    =================================================== -->
+
+    <section id="level5-question-3" class="screen level5-screen">
+
+        <div class="level-badge">
+            💙 LEVEL 5 💙
+        </div>
+
+        <div class="question-number">
+            Question 3
+        </div>
+
+        <h1>
+            Your girl says,
+            “I don't want anything for my birthday.”
+            <br><br>
+            You know she genuinely doesn't want an expensive gift.
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel5Answer(3, 'A')">
+                <span>A.</span>
+                Respect what she said but still make the day special
+                in a way she actually enjoys
+            </button>
+
+            <button onclick="checkLevel5Answer(3, 'B')">
+                <span>B.</span>
+                Buy the most expensive gift anyway because
+                you want to impress her
+            </button>
+
+            <button onclick="checkLevel5Answer(3, 'C')">
+                <span>C.</span>
+                Buy nothing because she said she doesn't want anything
+            </button>
+
+            <button onclick="checkLevel5Answer(3, 'D')">
+                <span>D.</span>
+                Ask her repeatedly what she wants until she gives you an answer
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 5 Q3 RESULT -->
+
+    <section id="level5-question-3-result" class="screen level5-screen">
+
+        <div class="success-icon">🎂💙</div>
+
+        <h1>
+            You understand her. 🥹💙
+        </h1>
+
+        <p class="bonus-title">
+            Level 5 Lesson 💡
+        </p>
+
+        <p>
+            Listen to what she says, but also understand the person.
+        </p>
+
+        <p>
+            Sometimes
+            <strong>
+                “I don't want anything expensive”
+            </strong>
+            doesn't mean
+            <strong>
+                “I don't want to feel special.”
+            </strong>
+        </p>
+
+        <button onclick="showQuestion('level5-question-4')">
+            Next Question → 💙
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 5 - QUESTION 4
+    =================================================== -->
+
+    <section id="level5-question-4" class="screen level5-screen">
+
+        <div class="level-badge">
+            💙 LEVEL 5 💙
+        </div>
+
+        <div class="question-number">
+            Question 4
+        </div>
+
+        <h1>
+            You both have busy schedules, but you notice that
+            you haven't spent much quality time together lately.
+            <br><br>
+            What should you do?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel5Answer(4, 'A')">
+                <span>A.</span>
+                Wait for her to complain about it first
+            </button>
+
+            <button onclick="checkLevel5Answer(4, 'B')">
+                <span>B.</span>
+                Communicate with her, find a time that works for both of you,
+                and intentionally make time for the relationship
+            </button>
+
+            <button onclick="checkLevel5Answer(4, 'C')">
+                <span>C.</span>
+                Tell her you're busy and she'll have to understand
+            </button>
+
+            <button onclick="checkLevel5Answer(4, 'D')">
+                <span>D.</span>
+                Cancel your other responsibilities whenever she wants
+                to spend time together
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 5 Q4 RESULT -->
+
+    <section id="level5-question-4-result" class="screen level5-screen">
+
+        <div class="success-icon">⏰💙</div>
+
+        <h1>
+            Exactly. 💙
+        </h1>
+
+        <p class="bonus-title">
+            Level 5 Lesson 💡
+        </p>
+
+        <p>
+            A healthy relationship needs intentional time
+            and communication.
+        </p>
+
+        <p>
+            You don't have to be available every minute,
+            but you should make an effort to stay connected
+            and make your partner feel important.
+        </p>
+
+        <button onclick="showQuestion('level5-question-5')">
+            Final Question → 💙
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 5 - QUESTION 5
+    =================================================== -->
+
+    <section id="level5-question-5" class="screen level5-screen">
+
+        <div class="level-badge">
+            💙 FINAL QUESTION 💙
+        </div>
+
+        <div class="question-number">
+            Question 5
+        </div>
+
+        <h1>
+            After being together for a while,
+            you become comfortable with each other.
+            <br><br>
+            What should you do to keep the relationship strong?
+        </h1>
+
+        <div class="answers">
+
+            <button onclick="checkLevel5Answer(5, 'A')">
+                <span>A.</span>
+                Stop making an effort because she already knows you love her
+            </button>
+
+            <button onclick="checkLevel5Answer(5, 'B')">
+                <span>B.</span>
+                Assume she knows how you feel and there's no need to say it
+            </button>
+
+            <button onclick="checkLevel5Answer(5, 'C')">
+                <span>C.</span>
+                Only make an effort when there is a special occasion
+            </button>
+
+            <button onclick="checkLevel5Answer(5, 'D')">
+                <span>D.</span>
+                Continue showing appreciation, communicating,
+                making time for each other, and doing thoughtful things
+                even after the relationship becomes comfortable
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEVEL 5 Q5 RESULT -->
+
+    <section id="level5-question-5-result" class="screen level5-screen">
+
+        <div class="success-icon">
+            💙✨🥹
+        </div>
+
+        <h1>
+            Level 5 Complete! 🎉
+        </h1>
+
+        <p class="bonus-title">
+            Final Level 5 Lesson 💡
+        </p>
+
+        <p>
+            Getting comfortable with someone should not mean
+            <strong>taking them for granted.</strong>
+        </p>
+
+        <p>
+            Love needs to be shown through
+            <strong>
+                everyday effort, appreciation, communication,
+                and small gestures
+            </strong>
+            — not only on birthdays or special occasions.
+        </p>
+
+        <p>
+            ❤️
+        </p>
+
+        <button onclick="showQuestion('level5-comment')">
+            One Last Thought → 💙
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         LEVEL 5 COMMENT
+    =================================================== -->
+
+    <section id="level5-comment" class="screen level5-screen">
+
+        <div class="emoji">
+            💙🥹
+        </div>
+
+        <h1>
+            Now Be Honest With Me... ❤️
+        </h1>
+
+        <p>
+            You've made it through all five levels.
+        </p>
+
+        <p>
+            So forget the quiz for a second.
+            Tell me something from your heart.
+        </p>
+
+        <div class="comment-box">
+
+            <label for="level5-comment-text">
+                One thing I will always do to keep my relationship strong is...
+            </label>
+
+            <textarea
+                id="level5-comment-text"
+                placeholder="Write something from your heart... 💙"
+                rows="6"
+            ></textarea>
+
+        </div>
+
+        <p class="small-note">
+            No perfect answer. Just be honest. 🥹❤️
+        </p>
+
+        <button onclick="saveLevel5Comment()">
+            Finish the Challenge 💙
+        </button>
+
+    </section>
+
+
+    <!-- ==================================================
+         FINAL SCREEN
+    =================================================== -->
+
+    <section id="final-screen" class="screen level4-screen">
+
+        <div class="emoji">
+            🥹❤️
+        </div>
+
+        <h1>
+            Challenge Complete! 🎉
+        </h1>
+
+        <p>
+            You officially survived:
+        </p>
+
+        <p>
+            💕 Level 1<br>
+            💜 Level 2<br>
+            🌹 Special Care<br>
+            🖤 Level 4<br>
+            💙 Level 5
+        </p>
+
+        <h2>
+            Future Husband Training: COMPLETE 😂❤️
+        </h2>
+
+        <p>
+            Remember:
+            <strong>
+                Listen. Communicate. Support. Care.
+            </strong>
+        </p>
+
+        <p>
+            And most importantly...
+        </p>
+
+        <h2>
+            Doctor mode OFF. Future-husband mode ON. 🩺😂❤️
+        </h2>
+<button onclick="retakeTest()">
+    🔄 Retake Test
+</button>
+    </section>
+
+<!-- ==================================================
+         CREATED BY
+    =================================================== -->
+
+    <div class="created-by">
+        © 2026 <strong>Kinnari Patel</strong> · Created with ❤️
+    </div>
+
+    <!-- ==================================================
+         WRONG ANSWER POPUP
+    =================================================== -->
+
+    <div id="wrong-popup" class="popup-overlay">
+
+        <div class="popup-card">
+
+            <div class="wrong-icon">
+                🩺
+            </div>
+
+            <h2>
+                Oops! Wrong Answer 😂
+            </h2>
+
+            <p id="wrong-message"></p>
+
+            <button onclick="closePopup()">
+                Try Again 😭
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
